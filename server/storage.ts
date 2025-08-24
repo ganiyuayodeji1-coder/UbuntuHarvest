@@ -1,80 +1,73 @@
-import { ContactFormData, Product } from "../shared/schema.js";
+import { type User, type InsertUser, type PriceInquiry, type InsertPriceInquiry, type ContactMessage, type InsertContactMessage } from "@shared/schema";
+import { randomUUID } from "crypto";
 
 export interface IStorage {
-  // Contact form submissions
-  saveContact(data: ContactFormData): Promise<void>;
-  getContacts(): Promise<ContactFormData[]>;
-  
-  // Products
-  getProducts(): Promise<Product[]>;
-  getProduct(id: string): Promise<Product | null>;
+  getUser(id: string): Promise<User | undefined>;
+  getUserByUsername(username: string): Promise<User | undefined>;
+  createUser(user: InsertUser): Promise<User>;
+  createPriceInquiry(inquiry: InsertPriceInquiry): Promise<PriceInquiry>;
+  createContactMessage(message: InsertContactMessage): Promise<ContactMessage>;
+  getAllPriceInquiries(): Promise<PriceInquiry[]>;
+  getAllContactMessages(): Promise<ContactMessage[]>;
 }
 
-// In-memory storage implementation
 export class MemStorage implements IStorage {
-  private contacts: ContactFormData[] = [];
-  private products: Product[] = [
-    {
-      id: "hibiscus",
-      name: "Hibiscus",
-      description: "Premium quality dried hibiscus petals sourced directly from trusted Nigerian farmers.",
-      origin: "Northern Nigeria (Kano, Kaduna, Sokoto states)",
-      quality: "Grade A, sun-dried, deep red color, free from impurities",
-      uses: ["Herbal teas", "Natural food coloring", "Health supplements", "Cosmetic products"],
-      benefits: [
-        "Direct sourcing ensures freshness and quality",
-        "Full traceability from farm to export",
-        "Supports sustainable farming practices",
-        "Competitive pricing with consistent supply",
-        "Ethical sourcing with fair trade practices"
-      ],
-    },
-    {
-      id: "sesame",
-      name: "Sesame Seeds",
-      description: "High-quality white sesame seeds with excellent oil content and purity standards.",
-      origin: "Middle Belt Nigeria (Benue, Nasarawa, Niger states)",
-      quality: "99.9% purity, low moisture content, high oil yield",
-      uses: ["Oil production", "Bakery products", "Tahini production", "Confectionery"],
-      benefits: [
-        "Consistent quality and grading",
-        "Bulk supply capabilities",
-        "Meets international export standards",
-        "Reliable year-round availability",
-        "Direct farmer relationships ensure best pricing"
-      ],
-    },
-    {
-      id: "cashew",
-      name: "Cashew Nuts",
-      description: "Premium raw cashew nuts with excellent kernel recovery rates and superior taste.",
-      origin: "Southwest Nigeria (Ogun, Oyo, Osun states)",
-      quality: "Large kernel size, minimal breakage, natural flavor",
-      uses: ["Snack foods", "Nut butter production", "Baking ingredients", "Cashew milk"],
-      benefits: [
-        "Superior kernel-to-shell ratio",
-        "Sustainable harvesting methods",
-        "Quality assurance at every stage",
-        "Flexible packaging options",
-        "Partnership with processing facilities"
-      ],
-    },
-  ];
+  private users: Map<string, User>;
+  private priceInquiries: Map<string, PriceInquiry>;
+  private contactMessages: Map<string, ContactMessage>;
 
-  async saveContact(data: ContactFormData): Promise<void> {
-    this.contacts.push(data);
+  constructor() {
+    this.users = new Map();
+    this.priceInquiries = new Map();
+    this.contactMessages = new Map();
   }
 
-  async getContacts(): Promise<ContactFormData[]> {
-    return this.contacts;
+  async getUser(id: string): Promise<User | undefined> {
+    return this.users.get(id);
   }
 
-  async getProducts(): Promise<Product[]> {
-    return this.products;
+  async getUserByUsername(username: string): Promise<User | undefined> {
+    return Array.from(this.users.values()).find(
+      (user) => user.username === username,
+    );
   }
 
-  async getProduct(id: string): Promise<Product | null> {
-    return this.products.find(p => p.id === id) || null;
+  async createUser(insertUser: InsertUser): Promise<User> {
+    const id = randomUUID();
+    const user: User = { ...insertUser, id };
+    this.users.set(id, user);
+    return user;
+  }
+
+  async createPriceInquiry(insertInquiry: InsertPriceInquiry): Promise<PriceInquiry> {
+    const id = randomUUID();
+    const inquiry: PriceInquiry = { 
+      ...insertInquiry, 
+      id, 
+      createdAt: new Date() 
+    };
+    this.priceInquiries.set(id, inquiry);
+    return inquiry;
+  }
+
+  async createContactMessage(insertMessage: InsertContactMessage): Promise<ContactMessage> {
+    const id = randomUUID();
+    const message: ContactMessage = { 
+      ...insertMessage, 
+      id, 
+      createdAt: new Date(),
+      company: insertMessage.company || null
+    };
+    this.contactMessages.set(id, message);
+    return message;
+  }
+
+  async getAllPriceInquiries(): Promise<PriceInquiry[]> {
+    return Array.from(this.priceInquiries.values());
+  }
+
+  async getAllContactMessages(): Promise<ContactMessage[]> {
+    return Array.from(this.contactMessages.values());
   }
 }
 

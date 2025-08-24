@@ -1,45 +1,63 @@
-import { Router } from "express";
-import { z } from "zod";
+import type { Express } from "express";
+import { createServer, type Server } from "http";
 import { storage } from "./storage";
-import { contactFormSchema } from "../shared/schema.js";
+import { insertPriceInquirySchema, insertContactMessageSchema } from "@shared/schema";
 
-const router = Router();
-
-// Contact form submission
-router.post("/api/contact", async (req, res) => {
-  try {
-    const data = contactFormSchema.parse(req.body);
-    await storage.saveContact(data);
-    res.json({ success: true, message: "Thank you for your message. We'll get back to you soon!" });
-  } catch (error) {
-    if (error instanceof z.ZodError) {
-      return res.status(400).json({ success: false, errors: error.issues });
+export async function registerRoutes(app: Express): Promise<Server> {
+  // Price inquiry endpoint
+  app.post("/api/price-inquiry", async (req, res) => {
+    try {
+      const inquiry = insertPriceInquirySchema.parse(req.body);
+      const created = await storage.createPriceInquiry(inquiry);
+      res.json({ success: true, inquiry: created });
+    } catch (error) {
+      res.status(400).json({ 
+        success: false, 
+        error: error instanceof Error ? error.message : "Invalid data" 
+      });
     }
-    res.status(500).json({ success: false, message: "Failed to send message" });
-  }
-});
+  });
 
-// Get products
-router.get("/api/products", async (req, res) => {
-  try {
-    const products = await storage.getProducts();
-    res.json(products);
-  } catch (error) {
-    res.status(500).json({ error: "Failed to fetch products" });
-  }
-});
-
-// Get single product
-router.get("/api/products/:id", async (req, res) => {
-  try {
-    const product = await storage.getProduct(req.params.id);
-    if (!product) {
-      return res.status(404).json({ error: "Product not found" });
+  // Contact message endpoint
+  app.post("/api/contact", async (req, res) => {
+    try {
+      const message = insertContactMessageSchema.parse(req.body);
+      const created = await storage.createContactMessage(message);
+      res.json({ success: true, message: created });
+    } catch (error) {
+      res.status(400).json({ 
+        success: false, 
+        error: error instanceof Error ? error.message : "Invalid data" 
+      });
     }
-    res.json(product);
-  } catch (error) {
-    res.status(500).json({ error: "Failed to fetch product" });
-  }
-});
+  });
 
-export { router };
+  // Get all price inquiries (for admin purposes)
+  app.get("/api/price-inquiries", async (req, res) => {
+    try {
+      const inquiries = await storage.getAllPriceInquiries();
+      res.json({ success: true, inquiries });
+    } catch (error) {
+      res.status(500).json({ 
+        success: false, 
+        error: "Failed to fetch inquiries" 
+      });
+    }
+  });
+
+  // Get all contact messages (for admin purposes)
+  app.get("/api/contact-messages", async (req, res) => {
+    try {
+      const messages = await storage.getAllContactMessages();
+      res.json({ success: true, messages });
+    } catch (error) {
+      res.status(500).json({ 
+        success: false, 
+        error: "Failed to fetch messages" 
+      });
+    }
+  });
+
+  const httpServer = createServer(app);
+  return httpServer;
+}
