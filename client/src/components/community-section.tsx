@@ -94,9 +94,9 @@ export default function CommunitySection() {
           </h3>
           <div className="bg-white bg-opacity-10 rounded-2xl p-8 backdrop-blur-sm max-w-4xl mx-auto">
             <p className="text-lg leading-relaxed opacity-90" data-testid="text-partnership-quote">
-              "Partnerships matter to us. We believe in working at eye-level—with our farmers in Africa, with governments, 
-              and with our customers. Together, we design solutions that fit real needs. From planning to implementation 
-              to follow-up, we remain by your side. The depth of involvement is yours to choose, but our commitment never wavers."
+              "Partnerships matter to us. We work at eye level with farmers in Africa, with governments, and with our client. 
+              Together, we create solutions that meet real needs. From planning to delivery and beyond, we stay by the client's 
+              side with unwavering commitment."
             </p>
           </div>
         </div>
