@@ -29,7 +29,7 @@ export default function HeroSection() {
             Shared Prosperity Through Ethical Agriculture
           </p>
           <p className="text-lg md:text-xl mb-8 max-w-3xl mx-auto opacity-90" data-testid="text-hero-description">
-            Connecting Nigerian farmers to global markets through ethical sourcing, sustainability, and direct trade partnerships
+            Connecting Nigerian Farm Produce to Markets and Opportunities through ethical sourcing, sustainability, and direct trade partnerships
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button 
