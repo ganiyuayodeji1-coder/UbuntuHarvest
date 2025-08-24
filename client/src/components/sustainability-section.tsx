@@ -20,8 +20,8 @@ export default function SustainabilitySection() {
               Sustainable Farming Initiatives
             </h3>
             <p className="text-lg text-earth-gray mb-8 text-center max-w-4xl mx-auto" data-testid="text-farming-initiatives-quote">
-              "We are advancing organic and sustainable farming in Africa—expanding hibiscus and sesame farming networks, 
-              supporting cashew processing, and piloting agroforestry projects for soil and water management."
+              "We are advancing organic and sustainable farming across Africa by expanding hibiscus and sesame networks, 
+              supporting cashew processing, and piloting sustainable palm plantations."
             </p>
             
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
