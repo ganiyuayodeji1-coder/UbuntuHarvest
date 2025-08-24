@@ -63,7 +63,7 @@ export default function CommunitySection() {
             Our Competency
           </h3>
           <p className="text-lg text-center mb-8 opacity-90 max-w-4xl mx-auto" data-testid="text-competency-description">
-            We distinguish ourselves through deep experience and collaboration with leading research and government institutions in Nigeria:
+            We distinguish ourselves through deep collaboration with leading research and government institutions in Nigeria:
           </p>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="text-center">
