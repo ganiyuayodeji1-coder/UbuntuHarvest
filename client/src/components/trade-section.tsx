@@ -30,8 +30,8 @@ export default function TradeSection() {
           {/* Hibiscus */}
           <div className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
             <img 
-              src="https://images.unsplash.com/photo-1614887162609-db2c7c7fe1e4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
-              alt="Premium hibiscus flowers" 
+              src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
+              alt="Dried hibiscus petals for tea and export" 
               className="w-full h-48 object-cover"
               data-testid="img-hibiscus" 
             />
@@ -65,8 +65,8 @@ export default function TradeSection() {
           {/* Sesame Seeds */}
           <div className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
             <img 
-              src="https://images.unsplash.com/photo-1557053908-4793c484d06f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
-              alt="High grade sesame seeds" 
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
+              alt="White sesame seeds ready for export" 
               className="w-full h-48 object-cover"
               data-testid="img-sesame" 
             />
@@ -100,8 +100,8 @@ export default function TradeSection() {
           {/* Cashew Nuts */}
           <div className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
             <img 
-              src="https://images.unsplash.com/photo-1508747703725-719777637510?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
-              alt="Premium cashew nuts" 
+              src="https://images.unsplash.com/photo-1553006590-2de4e5fb6bff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
+              alt="Raw cashew nuts for processing and export" 
               className="w-full h-48 object-cover"
               data-testid="img-cashew" 
             />

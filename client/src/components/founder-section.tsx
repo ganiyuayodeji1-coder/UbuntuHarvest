@@ -21,7 +21,7 @@ export default function FounderSection() {
               Ayodeji Abdulmalik Ganiyu, MCIWEM
             </h3>
             <p className="text-lg text-earth-gray mb-6 leading-relaxed" data-testid="text-founder-bio-1">
-              A passionate agricultural entrepreneur with deep expertise in sustainable farming and international trade. 
+              A passionate agricultural entrepreneur specializing in sustainable farming and international trade. 
               As a Member of the Chartered Institution of Water and Environmental Management (MCIWEM), 
               Ayodeji brings technical excellence and environmental consciousness to every aspect of Ubuntu Harvest.
             </p>
