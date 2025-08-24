@@ -1,6 +1,7 @@
 import { Tag, Route, Sprout } from "lucide-react";
 import { useState } from "react";
 import hibiscusImage from "@assets/image_1756048652238.png";
+import sesameImage from "@assets/image_1756048735661.png";
 
 export default function TradeSection() {
   const [selectedProduct, setSelectedProduct] = useState<string>("");
@@ -66,8 +67,8 @@ export default function TradeSection() {
           {/* Sesame Seeds */}
           <div className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
             <img 
-              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
-              alt="White sesame seeds ready for export" 
+              src={sesameImage} 
+              alt="Premium white sesame seeds in wooden bowl" 
               className="w-full h-48 object-cover"
               data-testid="img-sesame" 
             />
