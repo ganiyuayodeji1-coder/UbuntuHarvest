@@ -81,8 +81,8 @@ export default function SustainabilitySection() {
             </h3>
             <div className="bg-white border-l-4 border-ubuntu-green p-6 rounded-r-xl shadow-md mb-6">
               <p className="text-lg text-earth-gray leading-relaxed" data-testid="text-quality-quote">
-                "We ensure international quality by setting clear guidelines for harvesting, processing, and packaging. 
-                Our teams support certification processes and maintain rigorous product testing—guaranteeing consistency from farm to export."
+                "We ensure international quality by setting clear guidelines for planting, harvesting, processing, and packaging. 
+                Our teams support certification processes and maintain rigorous product testing guaranteeing consistency from farm to export."
               </p>
             </div>
             <div className="space-y-4">
