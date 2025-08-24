@@ -1,0 +1,67 @@
+1. Home Page
+
+Introduce Ubuntu Harvest as a startup linking Nigerian farmers to global markets.
+
+Explain the meaning of Ubuntu (“I am because we are”) and company values: ethical sourcing, sustainability, no child labor, direct trade.
+
+Include founder photo and bio: Ayodeji Abdulmalik Ganiyu, MCIWEM.
+
+Mention the company’s future vision, including the 50-hectare Palm Oil plantation project.
+
+2. Trade Page
+
+Showcase products: Hibiscus, Sesame Seeds, Cashew Nuts.
+
+Each product should have:
+
+Image
+
+Short description (highlight trade/health/culinary uses)
+
+“Ask for Price” button linking to a form (Name, Email, Product, Quantity).
+
+Emphasize premium quality, direct sourcing, and ethical partnerships.
+
+3. Community Engagement Page
+
+State company goal: exporting African crops to the UK and global markets.
+
+Show benefits to communities:
+
+Fair pricing and direct market access for smallholder farmers
+
+Sustainable development projects aligned with UN SDGs
+
+Training, women empowerment, youth employment
+
+Competency section: collaboration with IITA, NAERLS, FMARD (research, outreach, policy alignment).
+
+Emphasize sustainability, European-African trade, Afro-American trade.
+
+Paraphrase cooperative text: “We work closely with farmers, governments, and clients to design solutions that fit real needs. From planning to implementation, we stay involved while letting you choose your level of engagement.”
+
+4. Sustainability Page
+
+Detail ethical farming practices, environmental care, community development.
+
+Include initiatives: organic and sustainable farming of hibiscus, sesame, cashew; agroforestry; eco-friendly inputs; quality standards; vocational training and entrepreneurship support.
+
+5. Contact Page
+
+Nigeria Office: No. 5, Ojoo, Oyo State, Nigeria, +2348165073846
+
+UK Office: 38 Rhydyddings Park Road, Swansea, SA2 0AF, UK
+
+Include contact form (Name, Email, Message), clickable email, and optional embedded maps.
+
+Additional Instructions:
+
+Highlight company strengths in a concise way: quality products, direct sourcing, diverse portfolio.
+
+Showcase future projects (50-hectare Palm Oil plantation) on Home or Trade pages.
+
+Use earthy colors, clean modern fonts, startup-friendly design.
+
+Ensure all Ask for Price buttons open a form rather than direct checkout.
+
+Make the site responsive for desktop and mobile.

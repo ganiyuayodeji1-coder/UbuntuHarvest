@@ -1,0 +1,67 @@
+Prompt for Replit Website Builder
+
+Create a professional website section for Ubuntu Harvest with the following structure and content:
+
+1. Add Navigation Tab: Trade
+
+Under “Trade,” showcase our core export products: Hibiscus, Sesame Seeds, Cashew Nuts, and other crops as the company grows.
+
+Each crop should have a product page with:
+
+Image
+
+Description (origin, quality, uses)
+
+Why buy directly from Ubuntu Harvest (ethical sourcing, traceability, sustainability).
+
+2. Create Page: Community Engagement
+
+Headline: Growing Together, Building Futures
+
+Our Goal
+Ubuntu Harvest exists to export premium Nigerian crops—hibiscus, sesame, and cashew—to the UK and international markets. Our mission goes beyond trade: we are committed to giving back to local communities through economic empowerment, education, and sustainable development.
+
+Benefits to Communities
+
+We support economic success for smallholder farmers by ensuring fair pricing and direct market access.
+
+We invest in sustainable development projects, aligned with the United Nations Sustainable Development Goals (SDGs).
+
+We reinvest part of our profits into farmer training, women’s empowerment, and youth employment in agriculture.
+
+Competency
+We distinguish ourselves through deep experience and collaboration with leading research and government institutions in Nigeria, such as:
+
+IITA (International Institute of Tropical Agriculture) – globally respected for agricultural research and innovation.
+
+NAERLS (National Agricultural Extension and Research Liaison Services) – supporting farmer education and outreach.
+
+FMARD (Federal Ministry of Agriculture and Rural Development) – for agricultural policy alignment.
+
+Sustainability & Global Relations
+
+Championing ethical farming and sustainability at every step of the supply chain.
+
+Strengthening European–African trade relations with transparency and mutual respect.
+
+Building bridges through Afro-American trade relations, promoting shared prosperity across continents.
+
+3. Paraphrased Text Blocks for Inspiration
+
+Partnership & Cooperation
+“Partnerships matter to us. We believe in working at eye-level—with our farmers in Africa, with governments, and with our customers. Together, we design solutions that fit real needs. From planning to implementation to follow-up, we remain by your side. The depth of involvement is yours to choose, but our commitment never wavers.”
+
+Sustainable Farming Initiatives
+“We are advancing organic and sustainable farming in Africa—expanding hibiscus and sesame farming networks, supporting cashew processing, and piloting agroforestry projects for soil and water management. We also encourage local innovations in fertilizer, pest control, and eco-friendly inputs, reducing dependency on imports.”
+
+Quality & Standards
+“We ensure international quality by setting clear guidelines for harvesting, processing, and packaging. Our teams support certification processes and maintain rigorous product testing—guaranteeing consistency from farm to export.”
+
+Vocational Training & Empowerment
+“Ubuntu Harvest contributes to skills development by supporting training programs for farmers and young entrepreneurs. We are especially focused on creating pathways for women in agriculture, ensuring that success is shared across communities.”
+
+Entrepreneurship & Business Growth
+“We don’t just export crops—we nurture businesses. Our approach includes capacity-building for farmers’ cooperatives, mentoring in finance and marketing, and creating opportunities for African products in global markets.”
+
+Trade, Not Aid
+“We believe in fair trade, not dependency. By connecting African farmers directly to global buyers, we foster sustainable socio-economic growth and dignity in agriculture.”
