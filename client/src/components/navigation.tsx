@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import ubuntuLogo from "@assets/image_1756048083656.png";
 
 export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -21,9 +22,12 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-ubuntu-green rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-xl">UH</span>
-            </div>
+            <img 
+              src={ubuntuLogo} 
+              alt="Ubuntu Harvest Logo" 
+              className="w-16 h-16 object-contain"
+              data-testid="img-ubuntu-logo"
+            />
             <div>
               <h1 className="text-2xl font-bold text-ubuntu-green">Ubuntu Harvest</h1>
               <p className="text-xs text-earth-gray">Shared Prosperity Through Ethical Agriculture</p>

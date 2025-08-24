@@ -1,4 +1,5 @@
 import { Phone, Mail, MapPin } from "lucide-react";
+import ubuntuLogo from "@assets/image_1756048083656.png";
 
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
@@ -18,9 +19,12 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           <div>
             <div className="flex items-center space-x-3 mb-4">
-              <div className="w-10 h-10 bg-ubuntu-green rounded-full flex items-center justify-center">
-                <span className="text-white font-bold">UH</span>
-              </div>
+              <img 
+                src={ubuntuLogo} 
+                alt="Ubuntu Harvest Logo" 
+                className="w-12 h-12 object-contain brightness-0 invert"
+                data-testid="img-footer-logo"
+              />
               <div>
                 <h3 className="text-xl font-bold" data-testid="text-footer-brand">Ubuntu Harvest</h3>
                 <p className="text-sm opacity-75" data-testid="text-footer-tagline">Ethical Agriculture Export</p>
