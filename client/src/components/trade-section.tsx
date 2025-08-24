@@ -2,6 +2,7 @@ import { Tag, Route, Sprout } from "lucide-react";
 import { useState } from "react";
 import hibiscusImage from "@assets/image_1756048652238.png";
 import sesameImage from "@assets/image_1756048735661.png";
+import cashewImage from "@assets/image_1756048811047.png";
 
 export default function TradeSection() {
   const [selectedProduct, setSelectedProduct] = useState<string>("");
@@ -102,8 +103,8 @@ export default function TradeSection() {
           {/* Cashew Nuts */}
           <div className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
             <img 
-              src="https://images.unsplash.com/photo-1553006590-2de4e5fb6bff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
-              alt="Raw cashew nuts for processing and export" 
+              src={cashewImage} 
+              alt="Premium cashew nuts in wooden bowl" 
               className="w-full h-48 object-cover"
               data-testid="img-cashew" 
             />
