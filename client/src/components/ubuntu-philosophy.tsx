@@ -24,7 +24,7 @@ export default function UbuntuPhilosophy() {
               Ethical Sourcing
             </h3>
             <p className="text-earth-gray" data-testid="text-ethical-sourcing-description">
-              Direct partnerships with trusted Nigerian farmers ensuring fair trade practices
+              Your produce comes from trusted Nigerian farmers under fair trade standards and transparent partnerships.
             </p>
           </div>
           

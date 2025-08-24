@@ -150,7 +150,7 @@ export default function TradeSection() {
                 Ethical Sourcing
               </h4>
               <p className="text-earth-gray" data-testid="text-ethical-sourcing-benefit-description">
-                Direct partnerships with trusted Nigerian farmers ensuring fair trade and quality control
+                Your produce comes from trusted Nigerian farmers under fair trade standards and transparent partnerships.
               </p>
             </div>
             <div className="text-center">
