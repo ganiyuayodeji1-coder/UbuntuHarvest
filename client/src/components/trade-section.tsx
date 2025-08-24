@@ -1,5 +1,6 @@
 import { Tag, Route, Sprout } from "lucide-react";
 import { useState } from "react";
+import hibiscusImage from "@assets/image_1756048652238.png";
 
 export default function TradeSection() {
   const [selectedProduct, setSelectedProduct] = useState<string>("");
@@ -30,8 +31,8 @@ export default function TradeSection() {
           {/* Hibiscus */}
           <div className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
             <img 
-              src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
-              alt="Dried hibiscus petals for tea and export" 
+              src={hibiscusImage} 
+              alt="Premium hibiscus flower" 
               className="w-full h-48 object-cover"
               data-testid="img-hibiscus" 
             />
