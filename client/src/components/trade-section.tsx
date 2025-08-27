@@ -1,4 +1,4 @@
-import { Tag, Route, Sprout } from "lucide-react";
+import { Tag, Route, Sprout, CheckCircle } from "lucide-react";
 import { useState } from "react";
 import hibiscusImage from "@assets/image_1756048652238.png";
 import sesameImage from "@assets/image_1756048735661.png";
@@ -25,7 +25,7 @@ export default function TradeSection() {
           </h2>
           <p className="text-xl text-earth-gray max-w-3xl mx-auto" data-testid="text-trade-description">
             Direct from trusted farmers to global markets. Each product represents our commitment to 
-            quality, sustainability, and ethical partnerships.
+            quality, sustainability, and ethical partnerships. We offer both fumigated and non-fumigated crops to meet your specific requirements.
           </p>
         </div>
 
@@ -141,7 +141,7 @@ export default function TradeSection() {
           <h3 className="text-3xl font-bold text-earth-gray text-center mb-8" data-testid="text-why-choose-title">
             Why Buy Directly from Ubuntu Harvest?
           </h3>
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center">
               <div className="w-16 h-16 bg-ubuntu-green rounded-full flex items-center justify-center mx-auto mb-4">
                 <Tag className="text-white text-2xl w-8 h-8" />
@@ -173,6 +173,17 @@ export default function TradeSection() {
               </h4>
               <p className="text-earth-gray" data-testid="text-sustainability-benefit-description">
                 Environmentally conscious farming practices that protect ecosystems
+              </p>
+            </div>
+            <div className="text-center">
+              <div className="w-16 h-16 bg-hibiscus-red rounded-full flex items-center justify-center mx-auto mb-4">
+                <CheckCircle className="text-white text-2xl w-8 h-8" />
+              </div>
+              <h4 className="text-xl font-semibold text-earth-gray mb-3" data-testid="text-payment-terms-title">
+                Pay After Delivery
+              </h4>
+              <p className="text-earth-gray" data-testid="text-payment-terms-description">
+                Trusted service with flexible payment terms - pay only after you receive your quality crops
               </p>
             </div>
           </div>

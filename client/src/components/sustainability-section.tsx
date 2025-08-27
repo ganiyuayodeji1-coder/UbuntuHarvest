@@ -110,6 +110,12 @@ export default function SustainabilitySection() {
                   Farm-to-export consistency guarantee
                 </span>
               </div>
+              <div className="flex items-center">
+                <CheckCircle className="text-ubuntu-green mr-3 w-5 h-5" />
+                <span className="text-earth-gray" data-testid="text-quality-pest-free">
+                  All crops are pest-free and meet international quality standards
+                </span>
+              </div>
             </div>
           </div>
           <div>
