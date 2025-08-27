@@ -117,6 +117,16 @@ export default function ContactSection() {
                   <p className="text-earth-gray mb-2" data-testid="text-uk-office-address">
                     38 Rhydyddings Park Road, Swansea, SA2 0AF, UK
                   </p>
+                  <p className="text-earth-gray mb-2">
+                    <a 
+                      href="tel:+447401324679" 
+                      className="hover:text-ubuntu-green transition-colors flex items-center"
+                      data-testid="link-uk-phone"
+                    >
+                      <Phone className="w-4 h-4 mr-2" />
+                      +44 7401324679
+                    </a>
+                  </p>
                   <p className="text-earth-gray">
                     <a 
                       href="mailto:info@ubuntuharvest.com" 

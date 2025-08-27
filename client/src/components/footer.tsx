@@ -107,9 +107,13 @@ export default function Footer() {
                 <MapPin className="w-4 h-4 mr-2" />
                 UK: Swansea, Wales
               </p>
-              <p className="opacity-75 flex items-center" data-testid="text-footer-phone">
+              <p className="opacity-75 flex items-center" data-testid="text-footer-phone-nigeria">
                 <Phone className="w-4 h-4 mr-2" />
                 +234 816 507 3846
+              </p>
+              <p className="opacity-75 flex items-center" data-testid="text-footer-phone-uk">
+                <Phone className="w-4 h-4 mr-2" />
+                +44 7401324679
               </p>
               <p className="opacity-75 flex items-center" data-testid="text-footer-email">
                 <Mail className="w-4 h-4 mr-2" />
