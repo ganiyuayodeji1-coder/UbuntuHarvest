@@ -9,7 +9,7 @@ export default function CommunitySection() {
             Growing Together, Building Futures
           </h2>
           <p className="text-xl max-w-4xl mx-auto leading-relaxed" data-testid="text-community-description">
-            Ubuntu Harvest exists to export premium African crops (hibiscus, sesame, and cashew) to the UK and international markets. 
+            Ubuntu Harvest exists to export premium African crops (hibiscus, sesame, and cashew) to the UK, Netherlands, Spain, Germany, France, US, and other international markets. 
             Our mission goes beyond trade: we are committed to giving back to local communities through economic empowerment, 
             education, and sustainable development.
           </p>

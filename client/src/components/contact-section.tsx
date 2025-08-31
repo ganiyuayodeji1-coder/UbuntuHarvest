@@ -65,7 +65,7 @@ export default function ContactSection() {
             Get In Touch
           </h2>
           <p className="text-xl text-earth-gray max-w-3xl mx-auto" data-testid="text-contact-description">
-            Ready to partner with us? Contact our offices in Nigeria or the UK to discuss your bulk export requirements. 
+            Ready to partner with us? Contact our offices in Nigeria or the UK to discuss your bulk export requirements to the UK, Netherlands, Spain, Germany, France, US, and other international markets. 
             All communications are handled by our professional export team.
           </p>
         </div>

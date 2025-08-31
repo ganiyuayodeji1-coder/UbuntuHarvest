@@ -60,7 +60,7 @@ export default function UbuntuPhilosophy() {
               Direct Trade
             </h3>
             <p className="text-earth-gray" data-testid="text-direct-trade-description">
-              Empowering African farmers with fair access to UK and global markets while supporting the SDGs for inclusive growth and sustainable supply chains.
+              Empowering African farmers with fair access to UK, European (Netherlands, Spain, Germany, France), US, and global markets while supporting the SDGs for inclusive growth and sustainable supply chains.
             </p>
           </div>
         </div>

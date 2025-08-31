@@ -26,7 +26,7 @@ export default function FounderSection() {
               Ayodeji brings technical excellence and environmental consciousness to every aspect of Ubuntu Harvest.
             </p>
             <p className="text-lg text-earth-gray leading-relaxed" data-testid="text-founder-bio-2">
-              His vision extends beyond traditional agriculture export - connecting African farmers with global markets 
+              His vision extends beyond traditional agriculture export - connecting African farmers with UK, European (Netherlands, Spain, Germany, France), US, and global markets 
               while ensuring environmental sustainability and community empowerment at every step.
             </p>
           </div>
