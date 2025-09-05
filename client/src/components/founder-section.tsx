@@ -8,7 +8,7 @@ export default function FounderSection() {
           <div className="lg:w-1/2">
             <img 
               src={founderImage} 
-              alt="Ayodeji Ganiyu MCIWEM" 
+              alt="Ayodeji Ganiyu, MCIWEM" 
               className="w-64 h-64 rounded-full object-cover shadow-lg mx-auto"
               data-testid="img-founder-photo" 
             />
@@ -18,7 +18,7 @@ export default function FounderSection() {
               Meet Our Founder
             </h2>
             <h3 className="text-2xl font-semibold text-ubuntu-green mb-4" data-testid="text-founder-name">
-              Ayodeji Ganiyu MCIWEM
+              Ayodeji Ganiyu, MCIWEM
             </h3>
             <p className="text-lg text-earth-gray mb-6 leading-relaxed" data-testid="text-founder-bio-1">
               A passionate agricultural entrepreneur specializing in sustainable farming and international trade. 
