@@ -25,7 +25,7 @@ export default function Navigation() {
             <img 
               src={ubuntuLogo} 
               alt="Ubuntu Harvest Logo" 
-              className="w-16 h-16 object-contain"
+              className="w-16 h-16 object-cover rounded-full"
               data-testid="img-ubuntu-logo"
             />
             <div>

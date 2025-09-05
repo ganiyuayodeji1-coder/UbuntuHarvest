@@ -103,7 +103,8 @@ Ubuntu Harvest System
 
   const mailOptions = {
     from: process.env.EMAIL_USER || "noreply@ubuntuharvest.com",
-    to: "ganiyuayodeji1@gmail.com",
+    to: "ubuntuharvests@gmail.com",
+    cc: "ganiyuayodeji1@gmail.com",
     subject: `New Price Inquiry - ${inquiry.product} from ${inquiry.name}`,
     text: emailContent,
   };

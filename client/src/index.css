@@ -88,6 +88,26 @@
   html {
     scroll-behavior: smooth;
   }
+
+  /* Standardize all text typography */
+  h1, h2, h3, h4, h5, h6, p, span, div, a, button, input, textarea, label {
+    font-family: Inter, sans-serif !important;
+    font-weight: 400 !important;
+    color: var(--earth-gray) !important;
+  }
+
+  /* Responsive text alignment */
+  @media (max-width: 768px) {
+    h1, h2, h3, h4, h5, h6, p, span, div {
+      text-align: center !important;
+    }
+  }
+
+  @media (min-width: 769px) {
+    h1, h2, h3, h4, h5, h6, p, span, div {
+      text-align: left !important;
+    }
+  }
 }
 
 @layer utilities {
