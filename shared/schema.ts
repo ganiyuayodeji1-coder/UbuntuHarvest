@@ -13,8 +13,10 @@ export const priceInquiries = pgTable("price_inquiries", {
   id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
   name: text("name").notNull(),
   email: text("email").notNull(),
+  phone: text("phone").notNull(),
   product: text("product").notNull(),
   quantity: text("quantity").notNull(),
+  deliveryAddress: text("delivery_address").notNull(),
   createdAt: timestamp("created_at").defaultNow().notNull(),
 });
 

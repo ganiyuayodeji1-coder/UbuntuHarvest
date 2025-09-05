@@ -1,19 +1,14 @@
 import { Tag, Route, Sprout, CheckCircle } from "lucide-react";
-import { useState } from "react";
+import { useLocation } from "wouter";
 import hibiscusImage from "@assets/image_1756048652238.png";
 import sesameImage from "@assets/image_1756048735661.png";
 import cashewImage from "@assets/image_1756048811047.png";
 
 export default function TradeSection() {
-  const [selectedProduct, setSelectedProduct] = useState<string>("");
+  const [, navigate] = useLocation();
 
-  const openPriceModal = (product: string) => {
-    setSelectedProduct(product);
-    const modal = document.getElementById('price-modal');
-    if (modal) {
-      modal.classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
-    }
+  const requestPrice = (product: string) => {
+    navigate(`/price-inquiry?product=${encodeURIComponent(product)}`);
   };
 
   return (
@@ -56,7 +51,7 @@ export default function TradeSection() {
                 </ul>
               </div>
               <button 
-                onClick={() => openPriceModal('Hibiscus')}
+                onClick={() => requestPrice('Hibiscus')}
                 className="w-full bg-hibiscus-red hover:bg-red-700 text-white py-3 rounded-lg font-semibold transition-colors duration-200"
                 data-testid="button-ask-price-hibiscus"
               >
@@ -91,7 +86,7 @@ export default function TradeSection() {
                 </ul>
               </div>
               <button 
-                onClick={() => openPriceModal('Sesame Seeds')}
+                onClick={() => requestPrice('Sesame Seeds')}
                 className="w-full bg-ubuntu-brown hover:bg-yellow-700 text-white py-3 rounded-lg font-semibold transition-colors duration-200"
                 data-testid="button-ask-price-sesame"
               >
@@ -126,7 +121,7 @@ export default function TradeSection() {
                 </ul>
               </div>
               <button 
-                onClick={() => openPriceModal('Cashew Nuts')}
+                onClick={() => requestPrice('Cashew Nuts')}
                 className="w-full bg-ubuntu-green hover:bg-green-700 text-white py-3 rounded-lg font-semibold transition-colors duration-200"
                 data-testid="button-ask-price-cashew"
               >

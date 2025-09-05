@@ -8,7 +8,6 @@ import CommunitySection from "@/components/community-section";
 import SustainabilitySection from "@/components/sustainability-section";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
-import PriceInquiryModal from "@/components/price-inquiry-modal";
 
 export default function Home() {
   return (
@@ -35,7 +34,6 @@ export default function Home() {
         </section>
       </main>
       <Footer />
-      <PriceInquiryModal />
     </div>
   );
 }

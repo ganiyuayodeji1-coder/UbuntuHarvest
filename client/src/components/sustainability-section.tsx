@@ -116,14 +116,31 @@ export default function SustainabilitySection() {
                   All crops are pest-free and meet international quality standards
                 </span>
               </div>
+              <div className="flex items-center">
+                <CheckCircle className="text-ubuntu-green mr-3 w-5 h-5" />
+                <span className="text-earth-gray" data-testid="text-quality-fumigation">
+                  Fumigation services and comprehensive documentation available
+                </span>
+              </div>
+              <div className="mt-4 p-4 bg-ubuntu-cream rounded-lg">
+                <h5 className="font-semibold text-earth-gray mb-2 text-sm">Available Certifications:</h5>
+                <div className="grid grid-cols-2 gap-2 text-sm text-earth-gray">
+                  <div>• SGS Inspection Certificate</div>
+                  <div>• Phytosanitary Certificate</div>
+                  <div>• Fumigation Certificate</div>
+                  <div>• Port Sanitary Certificate</div>
+                  <div>• Health Certificate of Fitness</div>
+                  <div>• International Standards Compliance</div>
+                </div>
+              </div>
             </div>
           </div>
           <div>
             <img 
-              src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
-              alt="Quality control laboratory testing" 
+              src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
+              alt="Premium cashew nuts quality inspection" 
               className="w-full h-full object-cover rounded-xl shadow-lg"
-              data-testid="img-quality-lab" 
+              data-testid="img-quality-cashews" 
             />
           </div>
         </div>
