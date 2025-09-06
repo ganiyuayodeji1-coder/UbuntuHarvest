@@ -1,8 +1,8 @@
-# Ubuntu Harvest - Agricultural Export Platform
+# Ubuntu Harvests - Agricultural Export Platform
 
 ## Overview
 
-Ubuntu Harvest is a full-stack web application designed for an agricultural export startup that connects Nigerian farmers to global markets. The platform showcases premium Nigerian crops (Hibiscus, Sesame Seeds, and Cashew Nuts) while emphasizing ethical sourcing, sustainability, and community empowerment. Built as a modern single-page application with React frontend and Express backend, it features product showcases, price inquiry systems, contact forms, and comprehensive information about the company's Ubuntu philosophy ("I am because we are").
+Ubuntu Harvests is a full-stack web application designed for an agricultural export startup that connects Nigerian farmers to global markets. The platform showcases premium Nigerian crops (Hibiscus, Sesame Seeds, and Cashew Nuts) while emphasizing ethical sourcing, sustainability, and community empowerment. Built as a modern single-page application with React frontend and Express backend, it features product showcases, price inquiry systems, contact forms, and comprehensive information about the company's Ubuntu philosophy ("I am because we are").
 
 ## User Preferences
 

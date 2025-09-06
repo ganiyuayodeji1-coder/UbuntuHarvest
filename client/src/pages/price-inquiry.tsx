@@ -260,7 +260,7 @@ export default function PriceInquiry() {
         <div className="mt-8 text-center">
           <div className="bg-ubuntu-cream rounded-lg p-6">
             <h3 className="text-lg font-semibold text-earth-gray mb-3" data-testid="text-trust-title">
-              Why Choose Ubuntu Harvest?
+              Why Choose Ubuntu Harvests?
             </h3>
             <div className="grid md:grid-cols-3 gap-4 text-sm text-earth-gray">
               <div className="flex items-center justify-center" data-testid="text-trust-quality">

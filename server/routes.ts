@@ -98,7 +98,7 @@ Delivery Address: ${inquiry.deliveryAddress}
 Please follow up with this customer promptly.
 
 Best regards,
-Ubuntu Harvest System
+Ubuntu Harvests System
   `;
 
   const mailOptions = {

@@ -23,7 +23,7 @@ export default function FounderSection() {
             <p className="text-lg text-earth-gray mb-6 leading-relaxed" data-testid="text-founder-bio-1">
               A passionate agricultural entrepreneur specializing in sustainable farming and international trade. 
               As a Member of the Chartered Institution of Water and Environmental Management (MCIWEM), 
-              Ayodeji brings technical excellence and environmental consciousness to every aspect of Ubuntu Harvest.
+              Ayodeji brings technical excellence and environmental consciousness to every aspect of Ubuntu Harvests.
             </p>
             <p className="text-lg text-earth-gray leading-relaxed" data-testid="text-founder-bio-2">
               His vision extends beyond traditional agriculture export - connecting African farmers with UK, European (Netherlands, Spain, Germany, France), US, and global markets 
