@@ -96,6 +96,12 @@
     color: var(--earth-gray) !important;
   }
 
+  /* Override for footer - ensure white text is visible */
+  footer h1, footer h2, footer h3, footer h4, footer h5, footer h6, 
+  footer p, footer span, footer div, footer a, footer button, footer li {
+    color: white !important;
+  }
+
   /* Responsive text alignment */
   @media (max-width: 768px) {
     h1, h2, h3, h4, h5, h6, p, span, div {

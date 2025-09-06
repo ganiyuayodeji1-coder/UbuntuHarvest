@@ -117,7 +117,7 @@ export default function Footer() {
               </p>
               <p className="opacity-75 flex items-center" data-testid="text-footer-email">
                 <Mail className="w-4 h-4 mr-2" />
-                info@ubuntuharvest.com
+                ubuntuharvests@gmail.com
               </p>
             </div>
           </div>

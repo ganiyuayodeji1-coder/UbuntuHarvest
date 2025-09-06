@@ -129,12 +129,12 @@ export default function ContactSection() {
                   </p>
                   <p className="text-earth-gray">
                     <a 
-                      href="mailto:info@ubuntuharvest.com" 
+                      href="mailto:ubuntuharvests@gmail.com" 
                       className="hover:text-ubuntu-green transition-colors flex items-center"
                       data-testid="link-email"
                     >
                       <Mail className="w-4 h-4 mr-2" />
-                      info@ubuntuharvest.com
+                      ubuntuharvests@gmail.com
                     </a>
                   </p>
                 </div>
