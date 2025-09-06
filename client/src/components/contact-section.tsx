@@ -107,7 +107,7 @@ export default function ContactSection() {
             {/* UK Office */}
             <div className="bg-white rounded-xl p-6 shadow-md mb-8">
               <div className="flex items-start">
-                <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                <div className="w-12 h-12 bg-ubuntu-green rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                   <MapPin className="text-white w-6 h-6" />
                 </div>
                 <div>
@@ -129,12 +129,12 @@ export default function ContactSection() {
                   </p>
                   <p className="text-earth-gray">
                     <a 
-                      href="mailto:info@ubuntuharvest.com" 
+                      href="mailto:ubuntuharvests@gmail.com" 
                       className="hover:text-ubuntu-green transition-colors flex items-center"
                       data-testid="link-email"
                     >
                       <Mail className="w-4 h-4 mr-2" />
-                      info@ubuntuharvest.com
+                      ubuntuharvests@gmail.com
                     </a>
                   </p>
                 </div>
