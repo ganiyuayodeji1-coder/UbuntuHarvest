@@ -26,7 +26,7 @@ export default function Footer() {
                 data-testid="img-footer-logo"
               />
               <div>
-                <h3 className="text-xl font-bold" data-testid="text-footer-brand">Ubuntu Harvest</h3>
+                <h3 className="text-xl font-bold" data-testid="text-footer-brand">Ubuntu Harvests</h3>
                 <p className="text-sm opacity-75" data-testid="text-footer-tagline">Ethical Agriculture Export</p>
               </div>
             </div>
