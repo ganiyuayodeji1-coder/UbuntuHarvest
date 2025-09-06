@@ -21,9 +21,9 @@ export default function HeroSection() {
         }}
       ></div>
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
-        <div className="text-center hero-section">
+        <div className="text-center">
           <h1 className="text-5xl md:text-6xl font-bold mb-6" data-testid="text-hero-title">
-            Ubuntu Harvests
+            Ubuntu Harvest
           </h1>
           <p className="text-xl md:text-2xl mb-4 font-medium" data-testid="text-hero-subtitle">
             Shared Prosperity Through Ethical Agriculture

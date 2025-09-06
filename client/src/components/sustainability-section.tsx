@@ -161,7 +161,7 @@ export default function SustainabilitySection() {
             </h3>
             <div className="bg-white border-l-4 border-hibiscus-red p-6 rounded-r-xl shadow-md mb-6">
               <p className="text-lg text-earth-gray leading-relaxed" data-testid="text-training-quote">
-                "Ubuntu Harvests aims to contribute to skills development by supporting training programs for farmers and young entrepreneurs. 
+                "Ubuntu Harvest aims to contribute to skills development by supporting training programs for farmers and young entrepreneurs. 
                 We plan to create pathways for women in agriculture, ensuring that success is shared across communities."
               </p>
             </div>

@@ -134,7 +134,7 @@ export default function TradeSection() {
         {/* Why Choose Ubuntu Harvest */}
         <div className="bg-ubuntu-cream rounded-2xl p-8">
           <h3 className="text-3xl font-bold text-earth-gray text-center mb-8" data-testid="text-why-choose-title">
-            Why Buy Directly from Ubuntu Harvests?
+            Why Buy Directly from Ubuntu Harvest?
           </h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center">

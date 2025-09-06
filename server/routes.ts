@@ -33,15 +33,6 @@ export async function registerRoutes(app: Express): Promise<Server> {
     try {
       const message = insertContactMessageSchema.parse(req.body);
       const created = await storage.createContactMessage(message);
-      
-      // Send email notification
-      try {
-        await sendContactMessageEmail(message);
-      } catch (emailError) {
-        console.error("Failed to send contact email notification:", emailError);
-        // Continue even if email fails - don't block the response
-      }
-      
       res.json({ success: true, message: created });
     } catch (error) {
       res.status(400).json({ 
@@ -107,52 +98,13 @@ Delivery Address: ${inquiry.deliveryAddress}
 Please follow up with this customer promptly.
 
 Best regards,
-Ubuntu Harvests System
+Ubuntu Harvest System
   `;
 
   const mailOptions = {
     from: process.env.EMAIL_USER || "noreply@ubuntuharvest.com",
-    to: "ubuntuharvests@gmail.com",
-    cc: "ganiyuayodeji1@gmail.com",
+    to: "ganiyuayodeji1@gmail.com",
     subject: `New Price Inquiry - ${inquiry.product} from ${inquiry.name}`,
-    text: emailContent,
-  };
-
-  await transporter.sendMail(mailOptions);
-}
-
-// Email function for contact messages
-async function sendContactMessageEmail(message: any) {
-  // Create transporter using environment variables for email credentials
-  const transporter = nodemailer.createTransport({
-    host: process.env.EMAIL_HOST || "smtp.gmail.com",
-    port: parseInt(process.env.EMAIL_PORT || "587"),
-    secure: false,
-    auth: {
-      user: process.env.EMAIL_USER,
-      pass: process.env.EMAIL_PASSWORD,
-    },
-  });
-
-  const emailContent = `
-New Contact Message Received
-
-Name: ${message.name}
-Email: ${message.email}
-Company: ${message.company || 'Not provided'}
-Message: ${message.message}
-
-Please follow up with this customer promptly.
-
-Best regards,
-Ubuntu Harvests System
-  `;
-
-  const mailOptions = {
-    from: process.env.EMAIL_USER || "noreply@ubuntuharvest.com",
-    to: "ubuntuharvests@gmail.com",
-    cc: "ganiyuayodeji1@gmail.com",
-    subject: `New Contact Message from ${message.name}`,
     text: emailContent,
   };
 

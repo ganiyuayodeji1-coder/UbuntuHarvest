@@ -21,12 +21,12 @@ export default function Footer() {
             <div className="flex items-center space-x-3 mb-4">
               <img 
                 src={ubuntuLogo} 
-                alt="Ubuntu Harvests Logo" 
+                alt="Ubuntu Harvest Logo" 
                 className="w-12 h-12 object-contain brightness-0 invert"
                 data-testid="img-footer-logo"
               />
               <div>
-                <h3 className="text-xl font-bold" data-testid="text-footer-brand">Ubuntu Harvests</h3>
+                <h3 className="text-xl font-bold" data-testid="text-footer-brand">Ubuntu Harvest</h3>
                 <p className="text-sm opacity-75" data-testid="text-footer-tagline">Ethical Agriculture Export</p>
               </div>
             </div>
@@ -117,7 +117,7 @@ export default function Footer() {
               </p>
               <p className="opacity-75 flex items-center" data-testid="text-footer-email">
                 <Mail className="w-4 h-4 mr-2" />
-                ubuntuharvests@gmail.com
+                info@ubuntuharvest.com
               </p>
             </div>
           </div>
@@ -125,7 +125,7 @@ export default function Footer() {
         
         <div className="border-t border-gray-600 mt-8 pt-8 text-center">
           <p className="text-sm opacity-75" data-testid="text-footer-copyright">
-            © 2024 Ubuntu Harvests. All rights reserved. | "I am because we are" - Ubuntu Philosophy
+            © 2024 Ubuntu Harvest. All rights reserved. | "I am because we are" - Ubuntu Philosophy
           </p>
         </div>
       </div>
