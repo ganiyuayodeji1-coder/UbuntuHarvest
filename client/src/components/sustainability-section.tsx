@@ -135,11 +135,11 @@ export default function SustainabilitySection() {
               </div>
             </div>
           </div>
-          <div>
+          <div className="flex justify-center">
             <img 
               src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
               alt="Premium cashew nuts quality inspection" 
-              className="w-full h-full object-cover rounded-xl shadow-lg"
+              className="w-full max-w-md h-64 object-cover rounded-xl shadow-lg"
               data-testid="img-quality-cashews" 
             />
           </div>
