@@ -29,7 +29,7 @@ export default function Navigation() {
               data-testid="img-ubuntu-logo"
             />
             <div>
-              <h1 className="text-2xl font-bold text-ubuntu-green">Ubuntu Harvest</h1>
+              <h1 className="text-2xl font-bold text-ubuntu-green">Ubuntu Harvests</h1>
               <p className="text-xs text-earth-gray">Shared Prosperity Through Ethical Agriculture</p>
             </div>
           </div>

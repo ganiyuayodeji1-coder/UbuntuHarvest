@@ -117,7 +117,7 @@ export default function Footer() {
               </p>
               <p className="opacity-75 flex items-center" data-testid="text-footer-email">
                 <Mail className="w-4 h-4 mr-2" />
-                info@ubuntuharvest.com
+                ubuntuharvests@gmail.com
               </p>
             </div>
           </div>
@@ -125,7 +125,7 @@ export default function Footer() {
         
         <div className="border-t border-gray-600 mt-8 pt-8 text-center">
           <p className="text-sm opacity-75" data-testid="text-footer-copyright">
-            © 2024 Ubuntu Harvest. All rights reserved. | "I am because we are" - Ubuntu Philosophy
+            © 2024 Ubuntu Harvests. All rights reserved. | "I am because we are" - Ubuntu Philosophy
           </p>
         </div>
       </div>
