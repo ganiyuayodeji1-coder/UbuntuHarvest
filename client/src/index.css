@@ -102,17 +102,14 @@
     color: white !important;
   }
 
-  /* Responsive text alignment */
-  @media (max-width: 768px) {
-    h1, h2, h3, h4, h5, h6, p, span, div {
-      text-align: center !important;
-    }
+  /* Left align all content consistently */
+  h1, h2, h3, h4, h5, h6, p, span, div {
+    text-align: left !important;
   }
 
-  @media (min-width: 769px) {
-    h1, h2, h3, h4, h5, h6, p, span, div {
-      text-align: left !important;
-    }
+  /* Exception for centered hero section text */
+  .hero-section h1, .hero-section h2, .hero-section p {
+    text-align: center !important;
   }
 }
 

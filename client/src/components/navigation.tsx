@@ -25,12 +25,15 @@ export default function Navigation() {
             <img 
               src={ubuntuLogo} 
               alt="Ubuntu Harvests Logo" 
-              className="w-16 h-16 object-cover rounded-full"
+              className="w-12 h-12 md:w-16 md:h-16 object-cover rounded-full"
               data-testid="img-ubuntu-logo"
             />
-            <div>
+            <div className="hidden md:block">
               <h1 className="text-2xl font-bold text-ubuntu-green">Ubuntu Harvests</h1>
               <p className="text-xs text-earth-gray">Shared Prosperity Through Ethical Agriculture</p>
+            </div>
+            <div className="md:hidden">
+              <h1 className="text-lg font-bold text-ubuntu-green">Ubuntu Harvests</h1>
             </div>
           </div>
           
