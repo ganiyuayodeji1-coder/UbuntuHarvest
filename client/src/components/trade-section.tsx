@@ -3,7 +3,7 @@ import { useLocation } from "wouter";
 import hibiscusImage from "@assets/image_1756048652238.png";
 import sesameImage from "@assets/image_1756048735661.png";
 import cashewImage from "@assets/image_1756048811047.png";
-const gingerImage = "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80";
+import gingerImage from "@assets/image_1757259745560.png";
 
 export default function TradeSection() {
   const [, navigate] = useLocation();
