@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import ubuntuLogo from "@assets/image_1756048083656.png";
+import ubuntuLogo from "@assets/image_1757259535778.png";
 
 export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);

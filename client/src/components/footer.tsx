@@ -1,5 +1,5 @@
 import { Phone, Mail, MapPin } from "lucide-react";
-import ubuntuLogo from "@assets/image_1756048083656.png";
+import ubuntuLogo from "@assets/image_1757259535778.png";
 
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
@@ -22,7 +22,7 @@ export default function Footer() {
               <img 
                 src={ubuntuLogo} 
                 alt="Ubuntu Harvests Logo" 
-                className="w-16 h-16 object-contain bg-white rounded-lg p-2"
+                className="w-20 h-20 object-contain"
                 data-testid="img-footer-logo"
               />
               <div>
