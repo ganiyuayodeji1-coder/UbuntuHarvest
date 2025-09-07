@@ -3,6 +3,7 @@ import { useLocation } from "wouter";
 import hibiscusImage from "@assets/image_1756048652238.png";
 import sesameImage from "@assets/image_1756048735661.png";
 import cashewImage from "@assets/image_1756048811047.png";
+const gingerImage = "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80";
 
 export default function TradeSection() {
   const [, navigate] = useLocation();
@@ -24,7 +25,7 @@ export default function TradeSection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
           {/* Hibiscus */}
           <div className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
             <img 
@@ -124,6 +125,41 @@ export default function TradeSection() {
                 onClick={() => requestPrice('Cashew Nuts')}
                 className="w-full bg-ubuntu-green hover:bg-green-700 text-white py-3 rounded-lg font-semibold transition-colors duration-200"
                 data-testid="button-ask-price-cashew"
+              >
+                Ask for Price
+              </button>
+            </div>
+          </div>
+
+          {/* Ginger */}
+          <div className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
+            <img 
+              src={gingerImage} 
+              alt="Premium fresh ginger root" 
+              className="w-full h-48 object-cover"
+              data-testid="img-ginger" 
+            />
+            <div className="p-6">
+              <h3 className="text-2xl font-bold text-orange-600 mb-4" data-testid="text-ginger-title">
+                Ginger
+              </h3>
+              <p className="text-earth-gray mb-4 leading-relaxed" data-testid="text-ginger-description">
+                Premium fresh ginger root with intense flavor and high essential oil content. 
+                Sourced from Nigeria's finest farms for culinary, medicinal, and industrial applications.
+              </p>
+              <div className="mb-6">
+                <h4 className="font-semibold text-earth-gray mb-2">Uses:</h4>
+                <ul className="text-sm text-earth-gray space-y-1">
+                  <li>• Culinary spice and flavoring</li>
+                  <li>• Traditional medicine and teas</li>
+                  <li>• Essential oil extraction</li>
+                  <li>• Food processing and beverages</li>
+                </ul>
+              </div>
+              <button 
+                onClick={() => requestPrice('Ginger')}
+                className="w-full bg-orange-600 hover:bg-orange-700 text-white py-3 rounded-lg font-semibold transition-colors duration-200"
+                data-testid="button-ask-price-ginger"
               >
                 Ask for Price
               </button>

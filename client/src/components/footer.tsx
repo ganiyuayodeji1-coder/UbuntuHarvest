@@ -92,6 +92,7 @@ export default function Footer() {
               <li className="opacity-75" data-testid="text-footer-product-hibiscus">Premium Hibiscus</li>
               <li className="opacity-75" data-testid="text-footer-product-sesame">High-Grade Sesame Seeds</li>
               <li className="opacity-75" data-testid="text-footer-product-cashew">Premium Cashew Nuts</li>
+              <li className="opacity-75" data-testid="text-footer-product-ginger">Fresh Ginger Root</li>
               <li className="opacity-75" data-testid="text-footer-product-palm">Future: Palm Oil</li>
             </ul>
           </div>

@@ -112,6 +112,7 @@ export default function PriceInquiry() {
                         <option value="Hibiscus">Hibiscus</option>
                         <option value="Sesame Seeds">Sesame Seeds</option>
                         <option value="Cashew Nuts">Cashew Nuts</option>
+                        <option value="Ginger">Ginger</option>
                       </select>
                     </FormControl>
                     <FormMessage />
