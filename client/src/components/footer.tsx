@@ -21,8 +21,8 @@ export default function Footer() {
             <div className="flex items-center space-x-3 mb-4">
               <img 
                 src={ubuntuLogo} 
-                alt="Ubuntu Harvest Logo" 
-                className="w-12 h-12 object-contain brightness-0 invert"
+                alt="Ubuntu Harvests Logo" 
+                className="w-16 h-16 object-contain bg-white rounded-lg p-2"
                 data-testid="img-footer-logo"
               />
               <div>
