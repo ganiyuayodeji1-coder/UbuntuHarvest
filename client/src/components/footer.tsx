@@ -128,6 +128,12 @@ export default function Footer() {
           <p className="text-sm opacity-75" data-testid="text-footer-copyright">
             © 2024 Ubuntu Harvests. All rights reserved. | "I am because we are" - Ubuntu Philosophy
           </p>
+          <div className="mt-4 text-xs opacity-75" data-testid="text-footer-company-registration">
+            <p>UBUNTU HARVESTS LTD</p>
+            <p>Registered in England and Wales</p>
+            <p>Company No. 16793791</p>
+            <p>Registered Office: Swansea, United Kingdom</p>
+          </div>
         </div>
       </div>
     </footer>
